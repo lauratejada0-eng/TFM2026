@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TFM2026 - La identidad no se visita. Se recuerda</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Montserrat:wght@300;400;500;600&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Intro Video -->
+    <section id="intro" class="intro">
+        <video id="video-intro" controls>
+            <source src="MEDIA/video_intro.mp4" type="video/mp4">
+            Tu navegador no soporta el elemento de video.
+        </video>
+        <button id="skip-intro" class="skip-button">SALTAR A LA HISTORIA</button>
+    </section>
+
+    <!-- Hero Principal -->
+    <section id="hero" class="hero hidden">
+        <h1 class="hero-quote">La identidad no se visita. Se recuerda</h1>
+        <button id="deshacer-maleta" class="hero-button">DESHACIENDO LA MALETA</button>
+    </section>
+
+    <!-- Maleta Interactiva -->
+    <section id="maleta" class="maleta hidden">
+        <div style="position: relative; width: 100%; max-width: 1300px;">
+            <img src="MEDIA/maleta.png" alt="Maleta narrativa" class="maleta-img">
+            <!-- Hotspots invisibles -->
+            <div class="hotspot" id="hotspot-identidad" data-target="identidad-raiz" title="Caja de Recuerdos - Identidad y Raíz"></div>
+            <div class="hotspot" id="hotspot-ecos" data-target="ecos-acentos" title="Concha - Ecos y Acentos"></div>
+            <div class="hotspot" id="hotspot-arraigo" data-target="arraigo" title="Postal - Arraigo"></div>
+            <div class="hotspot" id="hotspot-retorno" data-target="retorno" title="Foto de Santiago - El Retorno"></div>
+            <div class="hotspot" id="hotspot-injerto" data-target="injerto" title="Libro Universitario - El Injerto"></div>
+            <div class="hotspot" id="hotspot-participativo" data-target="participativo" title="Carta - Tu Lugar en el Viaje"></div>
+        </div>
+    </section>
+
+    <!-- Menú Superior -->
+    <nav id="menu" class="menu hidden">
+        <ul>
+            <li><a href="#identidad-raiz">IDENTIDAD Y RAÍZ</a></li>
+            <li><a href="#ecos-acentos">ECOS Y ACENTOS</a></li>
+            <li><a href="#arraigo">ARRAIGO</a></li>
+            <li><a href="#retorno">EL RETORNO</a></li>
+            <li><a href="#injerto">EL INJERTO</a></li>
+            <li><a href="#participativo">TU LUGAR EN EL VIAJE</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección: IDENTIDAD Y RAÍZ -->
+    <section id="identidad-raiz" class="seccion">
+        <div class="seccion-header">
+            <h2>IDENTIDAD Y RAÍZ</h2>
+            <p class="frase-destacada">La raíz es esa parte de nosotros que sigue creciendo en una tierra que aún no pisamos.</p>
+        </div>
+        <div class="texto-largo">
+            <p>Hay identidades que no nacen únicamente en un territorio, sino en las historias que sobreviven dentro de una familia. Para quienes crecieron escuchando gaitas en Buenos Aires, palabras en gallego en una cocina cubana o recuerdos repetidos durante años alrededor de una mesa, Galicia existía mucho antes del viaje. Era una lluvia observada desde lejos, una receta, una fotografía amarillenta o el silencio nostálgico de quienes un día tuvieron que partir. La herencia gallega no apareció primero en los documentos, sino en la memoria emocional de quienes crecieron sintiendo pertenencia hacia un lugar que todavía no conocían.</p>
+            <p>Rocío recuerda cómo veía a su padre mirar la lluvia argentina pensando en Galicia. Belén habla de una casa donde los objetos, el idioma y las costumbres construían una "mini Galicia" al otro lado del océano. José creció escuchando hablar gallego a sus bisabuelas y algunas tradiciones familiares que mantenían vivo el vínculo con Galicia incluso desde Cuba. Andrea reconoce que fue gracias a la historia migratoria de su abuela que pudo reencontrarse con sus raíces y comprender de otra manera su identidad familiar. Fidel, aún después de diez años viviendo en Escocia, nunca dejó de sentir que pertenecía aquí. En todos ellos existe una misma sensación: la de haber heredado una tierra incluso antes de habitarla.</p>
+            <p>El regreso, entonces, no comienza cuando el avión aterriza. Comienza mucho antes, en aquello que las familias conservaron para que el origen nunca desapareciera del todo. Galicia aparece primero como relato familiar, luego como deseo y finalmente como experiencia propia. Entre recuerdos heredados y decisiones personales, cada protagonista termina reconstruyendo una relación distinta con esa tierra que durante años solo existió en la memoria de otros.</p>
+        </div>
+        <div class="contenido-3-columnas">
+            <div class="columna-izq">
+                <img src="MEDIA/fotos-andrea/andrea-identidad.jpeg" alt="Foto Andrea" class="foto-vertical" data-lightbox="foto1">
+                <img src="MEDIA/fotos-belen/belen-identidad.jpg" alt="Foto Belén" class="foto-vertical" data-lightbox="foto2">
+                <img src="MEDIA/fotos-jose/jose-identidad.jpg" alt="Foto José" class="foto-vertical" data-lightbox="foto3">
+            </div>
+            <div class="columna-centro">
+                <img src="MEDIA/fotos-rochi/rochi-identidad.JPG" alt="Foto Rocío" class="foto-vertical" data-lightbox="foto4">
+                <img src="MEDIA/fotos-andrea/andrea-identidad-2.jpeg" alt="Foto Andrea 2" class="foto-vertical" data-lightbox="foto5">
+            </div>
+            <div class="columna-der">
+                <video class="video-vertical" controls>
+                    <source src="MEDIA/videos-identidad/belen-identidad.mp4" type="video/mp4">
+                </video>
+                <video class="video-vertical" controls>
+                    <source src="MEDIA/videos-identidad/jose-identidad.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+        <div class="tira-horizontal">
+            <img src="MEDIA/fotos-rochi/rochi-identidad-2.JPG" alt="Foto Rocío" class="foto-tira" data-lightbox="foto6">
+            <video class="video-tira" controls>
+                <source src="MEDIA/videos-identidad/rochi-identidad.mp4" type="video/mp4">
+            </video>
+            <img src="MEDIA/fotos-belen/belen-identidad-2.jpg" alt="Foto Belén" class="foto-tira" data-lightbox="foto7">
+            <video class="video-tira" controls>
+                <source src="MEDIA/videos-identidad/jose-identidad-2.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+    <!-- Sección: ECOS Y ACENTOS -->
+    <section id="ecos-acentos" class="seccion">
+        <div class="seccion-header">
+            <h2>ECOS Y ACENTOS</h2>
+            <p class="frase-destacada">Hay sonidos que, aunque se escuchen lejos, siempre suenan a casa.</p>
+        </div>
+        <div class="texto-largo">
+            <p>La memoria también tiene sonido. A veces vive en una voz, en una pausa o en la forma particular de nombrar las cosas. Los protagonistas de esta historia crecieron entre acentos mezclados: el gallego de los abuelos, el español rioplatense, el ritmo caribeño o las expresiones aprendidas lejos de Galicia. Ninguno de esos sonidos desapareció con el tiempo. Al contrario: se transformaron en una brújula emocional capaz de conectar pasado y presente.</p>
+            <p>Rocío recuerda las gaitas sonando en casa como un puente constante hacia Galicia. José extraña las conversaciones familiares y las costumbres cotidianas que dejó en Cuba. Belén habla de la morriña desde un lugar inverso: sentir nostalgia por Galicia incluso antes de vivir aquí. Andrea describe cómo el idioma gallego, aunque le resultaba familiar por escucharlo en su familia, terminó convirtiéndose en uno de los choques culturales más fuertes al llegar a Santiago. Fidel, después de construir una vida en Escocia, reconoce que todavía vive dividido entre dos mundos y dos afectos. Sus voces revelan que migrar no significa romper con un lugar, sino aprender a convivir con varias pertenencias al mismo tiempo.</p>
+            <p>En cada acento permanece la prueba de que la identidad nunca es completamente fija; se mueve, cambia y se reconstruye con cada viaje. Las voces de los protagonistas conservan rastros de todos los lugares que han habitado y de todas las memorias que heredaron. Escucharlos es entender que el retorno también ocurre a través de los sonidos: aquello que se extraña, aquello que todavía se pronuncia distinto y aquello que sigue recordándonos quiénes somos.</p>
+        </div>
+        <div class="ecos-contenido">
+            <div class="protagonista">
+                <img src="MEDIA/retratos-andrea/retrato-andrea.jpg" alt="Retrato Andrea" class="retrato" data-lightbox="foto8">
+                <audio controls class="audio-barra">
+                    <source src="MEDIA/audios-ecos/andrea-ecos.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+            <div class="protagonista">
+                <img src="MEDIA/retratos-belen/retrato-belen.JPG" alt="Retrato Belén" class="retrato" data-lightbox="foto9">
+                <audio controls class="audio-barra">
+                    <source src="MEDIA/audios-ecos/belen-ecos.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+            <div class="protagonista">
+                <img src="MEDIA/retratos-jose/retrato-jose.JPG" alt="Retrato José" class="retrato" data-lightbox="foto10">
+                <audio controls class="audio-barra">
+                    <source src="MEDIA/audios-ecos/jose-ecos.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+            <div class="protagonista">
+                <img src="MEDIA/retratos-rochi/retrato-rochi.JPG" alt="Retrato Rocío" class="retrato" data-lightbox="foto11">
+                <audio controls class="audio-barra">
+                    <source src="MEDIA/audios-ecos/rochi-ecos.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: ARRAIGO -->
+    <section id="arraigo" class="seccion">
+        <div class="seccion-header">
+            <h2>ARRAIGO</h2>
+            <p class="frase-destacada">Al final, uno no es de donde nace, sino de donde decide quedarse.</p>
+        </div>
+        <div class="texto-largo">
+            <p>Quedarse también es una decisión emocional. Más allá de las oportunidades académicas o laborales, el arraigo aparece en los pequeños momentos cotidianos: aprender la cultura y las costumbres de una ciudad, crear nuevas amistades, adaptarse al clima, descubrir sabores, paisajes y empezar a imaginar una vida posible en otro lugar. Para muchos descendientes gallegos, regresar implica enfrentarse a una paradoja: sentirse cerca de sus raíces y, al mismo tiempo, descubrir que todavía son extranjeros.</p>
+            <p>José describe su adaptación como un proceso de altibajos, marcado por días difíciles y otros llenos de esperanza. Rocío reconoce que hay momentos en los que se siente completamente parte de Galicia y otros en los que se cuestiona todo. Belén habla de un recorrido emocional que comenzó con tristeza y terminó transformándose en independencia. Andrea recuerda que vivir en Galicia le permitió experimentar por primera vez la vida cotidiana fuera de Venezuela y entenderse a sí misma desde otro lugar. Fidel, aunque asegura que quiere quedarse, admite que todavía vive dividido entre Galicia y la vida que dejó atrás en Escocia.</p>
+            <p>El arraigo no siempre significa permanecer para siempre. A veces significa aceptar que un lugar logró transformarte profundamente, incluso si decides marcharte después. Para algunos, Galicia termina convirtiéndose en hogar; para otros, en una memoria persistente a la que siempre quieren volver. Lo que une todas las historias es la certeza de que el regreso no solo cambia la relación con un territorio, también modifica la forma en que cada uno entiende su propia identidad.</p>
+        </div>
+        <div class="videos-arriba">
+            <video class="video-horizontal" controls>
+                <source src="MEDIA/videos-arraigo/belen-arraigo.mp4" type="video/mp4">
+            </video>
+            <video class="video-horizontal" controls>
+                <source src="MEDIA/videos-arraigo/jose-arraigo.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="contenido-2-columnas">
+            <div class="columna-izq">
+                <p>El territorio que alberga nuestras historias se convierte gradualmente en hogar a través de la experiencia cotidiana y el encuentro genuino con sus gentes.</p>
+            </div>
+            <div class="columna-der">
+                <div class="collage">
+                    <img src="MEDIA/fotos-andrea/andrea-arraigo.png" alt="Foto Andrea" class="foto-collage" data-lightbox="foto12">
+                    <img src="MEDIA/fotos-belen/belen-arraigo-2.mp4" alt="Video Belén" class="foto-collage">
+                    <img src="MEDIA/fotos-jose/jose-arraigo.jpg" alt="Foto José" class="foto-collage" data-lightbox="foto13">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: EL RETORNO -->
+    <section id="retorno" class="seccion">
+        <div class="seccion-header">
+            <h2>EL RETORNO</h2>
+            <p class="frase-destacada">El camino de vuelta es el único que se recorre con el corazón de frente.</p>
+        </div>
+        <div class="texto-largo">
+            <p>Volver nunca es tan simple como regresar a casa. Para quienes crecieron escuchando historias sobre Galicia desde América Latina o construyeron una vida lejos de ella, el retorno implica enfrentarse a una tierra que parece familiar y desconocida al mismo tiempo. Galicia aparece entonces como una mezcla de herencia, expectativa y realidad. Un lugar que durante años existió en el relato familiar y que, al llegar, obliga a reinterpretar quiénes son realmente.</p>
+            <p>Fidel reconoce que siempre quiso volver, incluso cuando había logrado estabilidad profesional en Escocia. Andrea decidió regresar a Venezuela después del máster porque sentía que todavía necesitaba intentarlo en su país y comprobar qué podía hacer allí después de toda la experiencia vivida en Galicia. Belén habla de haber hecho el camino inverso al de sus abuelos: ellos emigraron por necesidad y ella llegó por elección. Rocío, aunque nunca imaginó quedarse definitivamente, admite que Galicia terminó cuestionando muchas certezas sobre su vida en Buenos Aires. José, por su parte, sí imagina un futuro estable aquí gracias a las oportunidades que encontró.</p>
+            <p>Cada historia demuestra que el retorno no tiene una única forma. Para algunos es permanencia, para otros es tránsito y para otros una pausa que nunca termina de cerrarse. Lo que une a todos es la necesidad de reconciliar la vida construida afuera con la memoria de aquello que siempre sintieron propio. El retorno, más que un destino final, aparece como una conversación constante entre pasado, presente y pertenencia.</p>
+        </div>
+        <div class="contenido-2-columnas">
+            <div class="columna-izq">
+                <img src="MEDIA/fotos-andrea/andrea-retorno.jpg" alt="Foto Andrea" class="foto-retorno" data-lightbox="foto14">
+                <img src="MEDIA/fotos-belen/belen-retorno.jpg" alt="Foto Belén" class="foto-retorno" data-lightbox="foto15">
+            </div>
+            <div class="columna-der">
+                <img src="MEDIA/fotos-rochi/rochi-retorno.JPG" alt="Foto Rocío" class="foto-retorno" data-lightbox="foto16">
+                <img src="MEDIA/fotos-jose/jose-retorno.jpg" alt="Foto José" class="foto-retorno" data-lightbox="foto17">
+            </div>
+        </div>
+        <div class="tira-horizontal">
+            <video class="video-tira" controls>
+                <source src="MEDIA/videos-retorno/belen-retorno.mp4" type="video/mp4">
+            </video>
+            <video class="video-tira" controls>
+                <source src="MEDIA/videos-retorno/jose-retorno.mp4" type="video/mp4">
+            </video>
+            <video class="video-tira" controls>
+                <source src="MEDIA/videos-retorno/rochi-retorno.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+    <!-- Sección: EL INJERTO -->
+    <section id="injerto" class="seccion">
+        <div class="seccion-header">
+            <h2>EL INJERTO</h2>
+            <p class="frase-destacada">Un puente entre lo que fuimos y el talento que hoy volvemos a ser.</p>
+        </div>
+        <div class="parte-institucional">
+            <div class="texto-largo">
+                <p>Las Becas BEME no representan únicamente una oportunidad académica. Funcionan como un puente entre generaciones separadas por décadas de migración y como una de las principales estrategias de retorno impulsadas por la Xunta de Galicia. A través de ellas, Galicia no solo recupera talento joven formado en otros países, sino que también reactiva vínculos emocionales que permanecieron vivos dentro de miles de familias gallegas repartidas por el mundo. Desde 2017, más de 2.000 descendientes de gallegos procedentes de más de 40 países han llegado a Galicia gracias al programa, principalmente desde Argentina, Cuba, Venezuela, Uruguay y Brasil.</p>
+                <p>Desde la Oficina Integral de Asesoramiento y Seguimiento al Retorno, Pilar Lence explica que el objetivo principal de las BEME es "facilitar el retorno de descendientes de gallegos del exterior", ofreciéndoles ayudas económicas integrales para cursar estudios de máster en las universidades gallegas. Las becas, que oscilan entre los 8.000 y los 12.500 euros, cubren matrícula, desplazamiento, alojamiento y manutención. Actualmente, el programa incluye cerca de un centenar de másteres oficiales en las universidades públicas gallegas, especialmente en áreas con alta demanda profesional como comunicación, ingeniería, energías renovables, ciencias sociales y tecnología.</p>
+                <p>Sin embargo, Pilar Lence también reconoce que el retorno no está exento de dificultades. Los trámites administrativos, la homologación de títulos y los procesos de adaptación siguen siendo algunos de los principales obstáculos para quienes llegan desde América Latina. Frente a ello, la Oficina de Retorno intenta convertirse en un punto de apoyo constante para los becarios, acompañándolos en medio de procedimientos burocráticos que muchas veces resultan complejos o abrumadores. Galicia, explica, fue históricamente una tierra de emigración y programas como este buscan, en cierta medida, reconstruir la relación con esas generaciones que crecieron lejos del territorio gallego.</p>
+            </div>
+            <div class="contenido-2-columnas">
+                <div class="columna-izq">
+                    <p>Los objetivos de las BEME van más allá de lo académico: buscan reconstruir la relación entre Galicia y su diáspora a través de la educación y el acompañamiento integral.</p>
+                </div>
+                <div class="columna-der">
+                    <img src="MEDIA/fotos-andrea/andrea-injerto.jpeg" alt="Foto Andrea" class="foto-injerto" data-lightbox="foto18">
+                    <video class="video-injerto" controls>
+                        <source src="MEDIA/videos-injerto/jose-injerto.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+        <div class="parte-protagonistas">
+            <div class="texto-largo">
+                <p>Los protagonistas coinciden en que la beca terminó significando mucho más que un apoyo económico. Para algunos representó la posibilidad de regresar; para otros, la oportunidad de construir por primera vez una experiencia propia en Galicia. Andrea recuerda que desde el inicio se sintió acompañada por la administración gallega, incluso cuando le faltaba documentación para completar el proceso. José destaca la importancia de la Oficina de Retorno durante su adaptación y Fidel reconoce que la beca fue "la excusa" que necesitaba para volver definitivamente. Belén, por su parte, habla de las contradicciones de un sistema que abre oportunidades valiosas, aunque todavía enfrenta desafíos en términos de empatía y acompañamiento hacia las personas migrantes. Rocío también reconoce que, más allá del componente académico, la experiencia terminó cuestionando muchas de las certezas que tenía sobre su propia identidad y sobre la relación que mantenía con Galicia desde la distancia.</p>
+                <p>Entre formularios, universidades, recuerdos familiares y nuevas oportunidades, las BEME terminan revelando algo más profundo que una política educativa. El programa muestra cómo el retorno puede convertirse en una forma contemporánea de reconstruir la relación entre Galicia y su diáspora. Más allá de las cifras y los procesos administrativos, detrás de cada beca existe una historia personal marcada por la memoria, la pertenencia y la necesidad de volver a conectar con un origen heredado.</p>
+            </div>
+            <div class="contenido-2-columnas">
+                <div class="columna-izq">
+                    <p>Las voces de los becarios revelan cómo una beca se convierte en mucho más que financiamiento: es un acto de reconocimiento y retorno.</p>
+                </div>
+                <div class="columna-der">
+                    <img src="MEDIA/fotos-belen/belen-injerto.jpeg" alt="Foto Belén" class="foto-prota" data-lightbox="foto19">
+                    <video class="video-prota" controls>
+                        <source src="MEDIA/videos-injerto/belen-injerto.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: TU LUGAR EN EL VIAJE -->
+    <section id="participativo" class="seccion">
+        <div class="seccion-header">
+            <h2>TU LUGAR EN EL VIAJE</h2>
+            <p class="frase-destacada">La memoria colectiva</p>
+        </div>
+        <div class="texto-largo">
+            <p>Toda migración deja preguntas abiertas. Algunas personas regresan. Otras se quedan lejos. Muchas aprenden a vivir entre dos lugares al mismo tiempo. Este espacio nace para quienes también crecieron escuchando historias sobre otro país, para quienes sienten nostalgia de un lugar donde nunca vivieron o para quienes alguna vez tuvieron que empezar de nuevo lejos de casa.</p>
+            <p>Las historias de este webdoc no buscan ofrecer respuestas definitivas sobre el retorno o la identidad. Buscan abrir una conversación sobre la memoria, la pertenencia y las raíces que sobreviven incluso después de cruzar océanos. Porque al final, todos cargamos alguna forma de maleta emocional: una llena de recuerdos, ausencias, decisiones y lugares que todavía seguimos intentando comprender.</p>
+        </div>
+        <div class="carta-antigua">
+            <h3>Comparte tu historia</h3>
+            <p>Tu voz, tu recuerdo y tu experiencia son parte de esta memoria colectiva.</p>
+            <textarea id="mensaje-usuario" placeholder="Escribe tu historia, tu recuerdo o tu reflexión aquí..."></textarea>
+            <button id="compartir" class="boton-compartir">COMPARTIR TU HISTORIA</button>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox hidden">
+        <span id="close-lightbox" class="close">&times;</span>
+        <img id="lightbox-img" src="" alt="">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
